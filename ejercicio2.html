@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 2</title>
+</head>
+<body>
+    <h1>Demostración de Output en Javascript</h1>
+
+    <button onclick="mostrarAlerta()">Mostrar mi nombre</button>
+
+    <br><br>
+
+    <p id="parrafoDos"></p>
+    <button onclick="actualizarParrafo()">Actualizar párrafo</button>
+
+    <script>
+        // Mensaje que se imprime en consola al cargar la página
+        console.log("La página se ha cargado correctamente.");
+
+        // Función para la alerta (pon tu nombre aquí)
+        function mostrarAlerta() {
+            alert("Hola, soy Gabriel Salvador");
+        }
+
+        // Función para cambiar el párrafo
+        function actualizarParrafo() {
+            document.getElementById("parrafoDos").innerHTML = "¡Texto actualizado con Javascript!";
+        }
+    </script>
+</body>
+</html>
